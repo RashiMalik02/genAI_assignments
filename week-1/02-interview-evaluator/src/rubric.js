@@ -9,9 +9,9 @@ SCORING RUBRIC (0-10)
 
 VERDICT BANDS
 - 8-10: Correct
-- 5-7: Partially correct
-- 2-4: Mostly incorrect or very incomplete
-- 0-1: Incorrect or irrelevant
+- 4-7: Partially correct (some valid ideas, important parts missing)
+- 2-3: Mostly incorrect
+- 0-1: Incorrect (wrong, irrelevant or no real attempt)
 
 Calibrate expectations to the stated difficulty: a beginner answer does not need advanced details, an advanced answer does.
 

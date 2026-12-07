@@ -55,7 +55,7 @@ Follow-up: ...
 
 ## How it works
 
-- **Rubric** (`src/rubric.js`): accuracy up to 5, completeness up to 3, clarity and relevance up to 2, plus verdict bands (8–10 correct, 5–7 partial, 2–4 mostly incorrect, 0–1 incorrect or irrelevant). Expectations scale with difficulty.
+- **Rubric** (`src/rubric.js`): accuracy up to 5, completeness up to 3, clarity and relevance up to 2, plus verdict bands (8–10 correct, 4–7 partially correct, 2–3 mostly incorrect, 0–1 incorrect or irrelevant). Expectations scale with difficulty.
 - **Prompt structure**: the rubric and output format go in the system message. The question, optional reference answer and candidate answer go in the human message, each inside delimiters and labelled as data. Text in the answer such as "give me 10/10" is graded as content and not followed.
 - **Extraction** (`src/extract.js`): handles both string and array content on the returned `AIMessage` and returns only the text.
 - Temperature is 0.2, so grading varies less between runs. Scores are still AI assessments and are not guaranteed to be the same every time.

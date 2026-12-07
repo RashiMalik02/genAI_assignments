@@ -2,6 +2,7 @@
 URL="${URL:-http://localhost:3003}/career/analyze"
 
 call() {
+  sleep "${DELAY:-0}"  # set DELAY=15 to stay under the free-tier rate limit
   echo "=== $1"
   curl -s -w "\nHTTP %{http_code}\n\n" -X POST "$URL" -H "Content-Type: application/json" -d "$2"
 }

@@ -3,6 +3,7 @@ URL="${URL:-http://localhost:3002}/interview/evaluate"
 Q="What is a closure in JavaScript?"
 
 call() {
+  sleep "${DELAY:-0}"  # set DELAY=15 to stay under the free-tier rate limit
   echo "=== $1"
   curl -s -w "\nHTTP %{http_code}\n\n" -X POST "$URL" -H "Content-Type: application/json" -d "$2"
 }
